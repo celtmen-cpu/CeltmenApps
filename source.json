@@ -2,8 +2,8 @@
   "name": "Celtmen-Apps",
   "subtitle": "All my iOS apps in one place.",
   "description": "Welcome to my source! Here you'll find all of my apps.",
-  "iconURL": "https://celtmen-cpu.github.io/CeltmenApps/Icon.PNG",
-  "headerURL": "https://celtmen-cpu.github.io/CeltmenApps/assets/optimized/header.jpg",
+  "iconURL": "https://raw.githubusercontent.com/celtmen-cpu/CeltmenApps/refs/heads/main/assets/source/logo-celtmen-apps.png",
+  "headerURL": "https://raw.githubusercontent.com/celtmen-cpu/CeltmenApps/refs/heads/main/assets/source/banniereCeltmenApps.png",
   "website": "https://celtmen-cpu.github.io/CeltmenApps/",
   "tintColor": "#0096FF",
   "apps": [
